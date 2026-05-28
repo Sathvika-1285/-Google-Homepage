@@ -1,0 +1,127 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Navbar */
+.navbar {
+  display: flex;
+  justify-content: flex-end;
+  padding: 15px 20px;
+}
+
+.navbar a {
+  margin-left: 15px;
+  text-decoration: none;
+  color: #333;
+  font-size: 14px;
+}
+
+.navbar a:hover {
+  text-decoration: underline;
+}
+
+.profile {
+  width: 32px;
+  height: 32px;
+  background: gray;
+  border-radius: 50%;
+  margin-left: 15px;
+}
+
+/* Main */
+.main {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Logo */
+.main img {
+  width: 272px;
+  margin-bottom: 20px;
+}
+
+/* Search Box */
+.search-box {
+  width: 500px;
+  max-width: 90%;
+  border: 1px solid #ddd;
+  border-radius: 25px;
+  padding: 10px 15px;
+  display: flex;
+  align-items: center;
+  position: relative;
+}
+
+.search-box input {
+  width: 100%;
+  border: none;
+  outline: none;
+  font-size: 16px;
+}
+
+/* Suggestions */
+#suggestions {
+  list-style: none;
+  width: 100%;
+  border: 1px solid #ddd;
+  border-top: none;
+  position: absolute;
+  background: white;
+  top: 45px;
+  left: 0;
+  z-index: 10;
+}
+
+#suggestions li {
+  padding: 10px;
+  cursor: pointer;
+}
+
+#suggestions li:hover {
+  background: #f1f1f1;
+}
+
+/* Buttons */
+.buttons {
+  margin-top: 20px;
+}
+
+.buttons button {
+  padding: 10px 15px;
+  margin: 5px;
+  border: 1px solid #ddd;
+  background: #f8f9fa;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+.buttons button:hover {
+  border: 1px solid #aaa;
+}
+
+/* Footer */
+.footer {
+  padding: 15px 20px;
+  background: #f2f2f2;
+  font-size: 14px;
+  color: #555;
+}
+.footer {
+  padding: 15px 20px;
+  background: #f2f2f2;
+  font-size: 14px;
+  color: #555;
+  text-align: center;   /* 👈 This makes it center */
+}
